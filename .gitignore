@@ -1,0 +1,4 @@
+.qwen4_colab_config.json
+.claude_qwen4_settings.json
+__pycache__/
+*.log
